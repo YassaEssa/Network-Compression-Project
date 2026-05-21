@@ -1,0 +1,11 @@
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\bin\Debug\ClientCompression.exe.config
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\bin\Debug\ClientCompression.exe
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\bin\Debug\ClientCompression.pdb
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\obj\Debug\ClientCompression.csproj.AssemblyReference.cache
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\obj\Debug\ClientCompression.Form1.resources
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\obj\Debug\ClientCompression.Properties.Resources.resources
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\obj\Debug\ClientCompression.csproj.GenerateResource.cache
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\obj\Debug\ClientCompression.csproj.CoreCompileInputs.cache
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\obj\Debug\ClientCompression.exe
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\obj\Debug\ClientCompression.pdb
+C:\Users\yas9s\source\repos\ClientCompression\ClientCompression\obj\Debug\ClientCompression.exe.config

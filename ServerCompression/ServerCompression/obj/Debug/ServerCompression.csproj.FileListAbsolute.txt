@@ -1,0 +1,11 @@
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\bin\Debug\ServerCompression.exe.config
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\bin\Debug\ServerCompression.exe
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\bin\Debug\ServerCompression.pdb
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\obj\Debug\ServerCompression.csproj.AssemblyReference.cache
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\obj\Debug\ServerCompression.Form1.resources
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\obj\Debug\ServerCompression.Properties.Resources.resources
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\obj\Debug\ServerCompression.csproj.GenerateResource.cache
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\obj\Debug\ServerCompression.csproj.CoreCompileInputs.cache
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\obj\Debug\ServerCompression.exe
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\obj\Debug\ServerCompression.pdb
+C:\Users\yas9s\source\repos\ServerCompression\ServerCompression\obj\Debug\ServerCompression.exe.config
